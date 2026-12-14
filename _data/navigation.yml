@@ -25,7 +25,7 @@ main:
     
   - title: "CV"
     url: ""
-    new_tab: true
+    new_tab: false
     
   # - title: "CV"
   #   url: /cv-json/
